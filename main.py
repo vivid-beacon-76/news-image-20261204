@@ -90,9 +90,8 @@ MASTHEAD = "THE WORLD IN ONE DAY"
 LEAD_TAG = "TOP STORY - RUSSIA"
 LEAD_HEAD = "BLAST AT NUCLEAR RESEARCH CENTRE KILLS FIVE"
 LEAD_BODY = (
-    "A fire and explosion tore through the Sarov weapons research site in "
-    "the Nizhny Novgorod region. Officials insist radiation levels stayed "
-    "normal, no leak reached the public, and the cause is under inquiry."
+    "A fire and explosion tore through the Sarov weapons research site. "
+    "Officials say radiation levels stayed normal and nothing leaked."
 )
 
 STORIES = [
